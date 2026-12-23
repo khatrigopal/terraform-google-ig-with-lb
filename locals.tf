@@ -1,0 +1,13 @@
+# locals {
+#   # network     = data.google_compute_network.terraform_vpc_kul.name
+#   #network     = google_compute_network.vpc_network.name
+#   network = var.required["network"] == true ? google_compute_network.vpc_network[0].name : var.network_id
+#   ssh-keys    = "${var.ssh_user}:${tls_private_key.keypair.private_key_pem}"
+#   zones_count = length(data.google_compute_zones.available.names)
+# }
+
+locals {
+  network     = var.required["network"] == true ? google_compute_network.vpc_network[0].name : var.network_name
+  ssh-keys    = "${var.ssh_user}:${tls_private_key.keypair.public_key_openssh}"
+  zones_count = length(data.google_compute_zones.available.names)
+}

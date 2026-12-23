@@ -1,0 +1,15 @@
+ssh_user     = "appuser"
+machine_type = "e2-micro"
+min_replicas = 2
+max_replicas = 3
+cpu_target   = 0.50
+name         = "khatrig"
+# region        = "us-central1"
+# subnet_cidr   = "10.10.10.0/24"
+# instance_tags = ["ig-instance", "training", "trainer-kul"]
+# db_version    = "POSTGRES_16"
+# db_tier       = "db-f1-micro"
+# db_name       = "demo_db"
+# db_username = "dbuser"
+# db_backup_enabled = false
+# db_disk_size = 10
